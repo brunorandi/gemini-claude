@@ -1,6 +1,6 @@
 {
   "name": "gemini",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Conecta o Google Gemini (chave gratuita do AI Studio) ao Claude para segundas opiniões e buscas na web com Google Search.",
   "author": {
     "name": "Bruno Randi"
