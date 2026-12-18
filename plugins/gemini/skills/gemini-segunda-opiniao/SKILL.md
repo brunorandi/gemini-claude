@@ -1,9 +1,11 @@
 ---
 name: gemini-segunda-opiniao
-description: Consulta o Google Gemini para pedir uma segunda opinião sobre uma análise, decisão, texto ou código, ou para fazer buscas na web com Google Search. Use quando o usuário disser "pergunta ao Gemini", "segunda opinião", "o que o Gemini acha", "confere com o Gemini", "pesquisa no Gemini", "busca com o Gemini", ou quando uma decisão importante se beneficiar de um revisor independente.
+description: Consulta o Google Gemini para pedir uma segunda opinião sobre uma análise, decisão, texto ou código, ou para fazer buscas na web com Google Search. Use quando o usuário disser "pergunta ao Gemini", "segunda opinião", "o que o Gemini acha", "confere com o Gemini", "pesquisa no Gemini", "busca com o Gemini". Use SOMENTE quando o usuário pedir o Gemini explicitamente na mensagem; nunca por iniciativa própria.
 ---
 
 # Gemini: segunda opinião e busca
+
+**Só use o Gemini quando o usuário pedir, com a palavra "Gemini" na mensagem atual.** Não ofereça nem chame o Gemini por conta própria, nem para conferir a sua resposta. Um hook deste plugin bloqueia qualquer ferramenta do Gemini quando a última mensagem do usuário não fala em Gemini, desliga a busca quando ela não pede busca (busca, pesquisa, procura, internet, web, Google, online) e bloqueia `gemini_deep_research` nesse caso. Se uma chamada for bloqueada, não tente contornar: explique ao usuário o motivo que o hook deu.
 
 O servidor MCP `gemini` deste plugin expõe ferramentas do Google Gemini. As principais:
 
