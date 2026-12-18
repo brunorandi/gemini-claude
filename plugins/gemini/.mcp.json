@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "gemini": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@houtini/gemini-mcp@2"],
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}",
+        "GEMINI_DEFAULT_MODEL": "gemini-3-flash-preview",
+        "GEMINI_DEEP_RESEARCH_MODEL": "gemini-3-flash-preview",
+        "GEMINI_DEEP_RESEARCH_SEARCH_MODEL": "gemini-3-flash-preview",
+        "GEMINI_IMAGE_ANALYSIS_MODEL": "gemini-3-flash-preview",
+        "GEMINI_IMAGE_DESCRIBE_MODEL": "gemini-3-flash-preview",
+        "GEMINI_DEFAULT_GROUNDING": "true"
+      }
+    }
+  }
+}
