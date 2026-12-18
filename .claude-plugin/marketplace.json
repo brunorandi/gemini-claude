@@ -1,0 +1,17 @@
+{
+  "name": "gemini-claude",
+  "owner": {
+    "name": "Bruno Randi"
+  },
+  "metadata": {
+    "description": "Plugins pessoais do Bruno para o Claude"
+  },
+  "plugins": [
+    {
+      "name": "gemini",
+      "source": "./plugins/gemini",
+      "description": "Conecta o Google Gemini (chave gratuita do AI Studio) ao Claude para segundas opiniões e buscas na web com Google Search.",
+      "version": "0.1.0"
+    }
+  ]
+}
